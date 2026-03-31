@@ -1,0 +1,7 @@
+print("this is my first code in python")
+print("hi pyhton")
+#print('hele')
+print("--------------------")
+print("fu\nn")
+print("--------------------")
+print("Hi \"python\"")

@@ -1,0 +1,20 @@
+age=29
+height=5.10
+name="mahidhar"
+student=True
+future=None
+print("AGE:",age)
+print(type(age))
+#print(len(age))
+print("Height:",height)
+print(type(height))
+#print(len(height))
+print("Name:",name)
+print(type(name))
+print(len(name))
+print("Studying:",student)
+print(type(student))
+#print(len(student))
+print("Further plan:",future)
+print(type(future))
+#print(len(future))
